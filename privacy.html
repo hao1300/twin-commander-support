@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Privacy for Twin Commander, the desktop file manager from ChatbotsPlace LLC.">
+<title>Privacy · Twin Commander</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f7f9fa;color:#223443;font:17px/1.7 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+header{background:white;border-bottom:1px solid #dce6e9}
+nav,main,footer{max-width:800px;padding-inline:clamp(20px,5vw,52px);margin:auto}
+nav,nav a,footer{display:flex;align-items:center;gap:20px}
+nav{min-height:76px;flex-wrap:wrap;padding-block:15px}
+nav a,footer a{font-size:15px;font-weight:550;text-decoration:none}
+nav a:first-child{font-weight:720;font-size:17px;margin-right:auto;color:#193641;gap:10px;letter-spacing:-.4px}
+nav a[aria-current]{color:#15372f;text-decoration:underline;text-underline-offset:7px;text-decoration-color:#138f75;text-decoration-thickness:2px}
+main{padding-block:44px}
+h1,h2{color:#142e3b;line-height:1.2;letter-spacing:-.03em}
+h1{margin:0 0 20px;font-size:clamp(30px,5.4vw,42px)}
+h2{font-size:23px;margin:38px 0 10px}
+p{margin:0 0 14px;overflow-wrap:anywhere}
+em{font-size:15px;color:#506474}
+strong{font-weight:640}
+a{color:#096957;text-underline-offset:3px}
+a:hover{text-decoration:underline;color:#075d49}
+code{font-size:15px;background:#e4edef;border-radius:4px;padding:2px 5px}
+footer{font-size:14px;color:#4b6471;border-top:1px solid #dce6e9;padding-block:22px;flex-wrap:wrap;justify-content:space-between}
+@media(max-width:520px){nav a:first-child{width:100%} nav{gap:12px 20px}main{padding-block:30px}body{font-size:16px}}
+</style>
+</head>
+<body>
+<header><nav aria-label="Main">
+<a href="./"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#0e6d60"/><path d="M6 8h8v16H6zm12 0h8v16h-8z" fill="#dff8ef"/><path d="M8 12h4m-4 4h3m9-4h4m-4 4h4m-4 4h2" stroke="#117561" stroke-width="1.5"/></svg>Twin Commander</a>
+<a href="./">Support</a><a href="privacy.html" aria-current="page">Privacy</a>
+</nav></header>
+<main><h1>Twin Commander privacy policy</h1>
+<p><em>Effective December 28, 2026 · macOS and Windows desktop editions</em></p>
+<p>ChatbotsPlace LLC develops Twin Commander. You can use the file manager without creating a Twin Commander account.</p>
+<h2>Files and previews</h2>
+<p>Twin Commander reads the folders you open and the files you choose to preview, edit, copy or move. It processes local previews on your computer. It does not upload your files, folder listings or preview contents to ChatbotsPlace. The desktop app does not include advertising or usage analytics.</p>
+<p>The Mac App Store edition remembers folders you choose using macOS security-scoped bookmarks stored in the app’s container. To remove a saved permission, open <strong>Settings → Folder access</strong> and select <strong>Forget</strong>. This does not delete any files. If the same folder is accessible through another permission, remove that permission too.</p>
+<h2>Connections you choose</h2>
+<p>When you connect to an SSH server, Twin Commander communicates directly with that server. The server can see your network address, username and the operations you perform. It receives files you send to it and requests for files you open. The server operator controls its logs and retention.</p>
+<p>Password authentication sends your password to the selected server through the SSH connection. With public-key authentication, your private key stays on your computer or in your SSH agent. Twin Commander may read a local SSH known-hosts file to check the server identity. The Mac App Store edition uses a file picker for SSH private keys and does not save a permanent permission to the key through that picker.</p>
+<h2>Settings and saved servers</h2>
+<p>Twin Commander stores your preferences and keyboard shortcuts on your device. After a successful connection it saves the host, port, username, authentication method and any selected key file path to help you reconnect. The saved profile does not include your password, passphrase or private key contents.</p>
+<p>To remove a saved connection, open the menu next to <strong>Connect SSH</strong> and use <strong>Forget</strong> for that entry. This removes the local profile. Files on the server and your original key file are unaffected.</p>
+<h2>Other programs</h2>
+<p>When you choose to open a file or terminal in another program, that program receives the file or folder path. If the edition you use supports running package scripts, scripts and their tools can read files and access the network with the permissions you grant them. Run scripts only from projects you trust. These programs and any network locations or sync services you use have their own privacy practices.</p>
+<h2>Store and support</h2>
+<p>If you get Twin Commander from the Mac App Store or Microsoft Store, that store processes the download and any purchases under its own privacy policy. Twin Commander checks your trial and purchase status with the store. Files, server details and SSH credentials are not part of that check. ChatbotsPlace does not receive your payment card details from Twin Commander.</p>
+<p>The <a href="https://hao1300.github.io/twin-commander-support/">support website</a> is hosted on GitHub Pages. When you visit it, GitHub receives ordinary web requests and handles them under the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>. We use no analytics scripts or advertising on the support site.</p>
+<p>If you contact us, we receive your email address and the information you choose to send so that we can help. We retain support correspondence as needed to handle and follow up on your request and meet applicable legal obligations. Please remove credentials, private keys and confidential file contents from messages and screenshots. Contact <a href="mailto:support@chatbotsplace.com">support@chatbotsplace.com</a> with questions about your information or to request deletion of a support conversation.</p>
+</main>
+<footer><span>© 2026 ChatbotsPlace LLC</span><a href="mailto:support@chatbotsplace.com">support@chatbotsplace.com</a></footer>
+</body>
+</html>
