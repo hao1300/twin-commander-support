@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Privacy for Twin Commander, the desktop file manager from ChatbotsPlace LLC.">
+<meta name="description" content="Privacy for Twin Commander, the two-pane file manager from ChatbotsPlace LLC.">
 <title>Privacy · Twin Commander</title>
 <style>
 *{box-sizing:border-box}
@@ -35,21 +35,23 @@ footer{font-size:14px;color:#4b6471;border-top:1px solid #dce6e9;padding-block:2
 <a href="./">Support</a><a href="privacy.html" aria-current="page">Privacy</a>
 </nav></header>
 <main><h1>Twin Commander privacy policy</h1>
-<p><em>Effective December 28, 2026 · macOS and Windows desktop editions</em></p>
+<p><em>Effective December 29, 2026 · macOS, Windows and Android</em></p>
 <p>ChatbotsPlace LLC develops Twin Commander. You can use the file manager without creating a Twin Commander account.</p>
 <h2>Files and previews</h2>
-<p>Twin Commander reads the folders you open and the files you choose to preview, edit, copy or move. It processes local previews on your computer. It does not upload your files, folder listings or preview contents to ChatbotsPlace. The desktop app does not include advertising or usage analytics.</p>
+<p>Twin Commander reads the folders you open and the files you choose to preview, edit, copy or move. It processes local previews on your device. It does not upload your files, folder listings or preview contents to ChatbotsPlace. The app does not include advertising or usage analytics.</p>
 <p>The Mac App Store edition remembers folders you choose using macOS security-scoped bookmarks stored in the app’s container. To remove a saved permission, open <strong>Settings → Folder access</strong> and select <strong>Forget</strong>. This does not delete any files. If the same folder is accessible through another permission, remove that permission too.</p>
+<p>On Android, you can work in <strong>App files</strong> and use Android’s file picker to import or export individual files. If you choose <strong>Phone storage</strong>, Twin Commander requests storage permission so you can browse, search by name, copy, edit, move and delete files across shared folders. You can turn off <strong>All files access</strong> in Android Settings. The app cannot read other apps’ private files. Clearing app data or uninstalling removes files in <strong>App files</strong>. Export anything you want to keep first.</p>
 <h2>Connections you choose</h2>
 <p>When you connect to an SSH server, Twin Commander communicates directly with that server. The server can see your network address, username and the operations you perform. It receives files you send to it and requests for files you open. The server operator controls its logs and retention.</p>
-<p>Password authentication sends your password to the selected server through the SSH connection. With public-key authentication, your private key stays on your computer or in your SSH agent. Twin Commander may read a local SSH known-hosts file to check the server identity. The Mac App Store edition uses a file picker for SSH private keys and does not save a permanent permission to the key through that picker.</p>
+<p>Password authentication sends your password to the selected server through the SSH connection. With public-key authentication, your private key stays on your device or in your SSH agent. Twin Commander may read a local SSH known-hosts file to check the server identity. The Mac App Store edition uses a file picker for SSH private keys and does not save a permanent permission to the key through that picker.</p>
 <h2>Settings and saved servers</h2>
-<p>Twin Commander stores your preferences and keyboard shortcuts on your device. After a successful connection it saves the host, port, username, authentication method and any selected key file path to help you reconnect. The saved profile does not include your password, passphrase or private key contents.</p>
+<p>Twin Commander stores your preferences and keyboard shortcuts on your device. After a successful connection it saves the host, port, username, authentication method and, on desktop, any selected key file path to help you reconnect. The saved profile does not include your password, passphrase or private key contents.</p>
+<p>On Android, if you choose <strong>Save key on this device</strong>, Twin Commander stores a separate encrypted copy of the SSH key in private storage excluded from backups. Android Keystore protects the encryption key. Android checks your fingerprint or other strong biometric each time you save or unlock the key. Twin Commander receives the authentication result and has no access to your biometric data. Choose <strong>Remove…</strong> in the SSH form to delete the encrypted copy. Forgetting the connection also removes that copy.</p>
 <p>To remove a saved connection, open the menu next to <strong>Connect SSH</strong> and use <strong>Forget</strong> for that entry. This removes the local profile. Files on the server and your original key file are unaffected.</p>
 <h2>Other programs</h2>
 <p>When you choose to open a file or terminal in another program, that program receives the file or folder path. If the edition you use supports running package scripts, scripts and their tools can read files and access the network with the permissions you grant them. Run scripts only from projects you trust. These programs and any network locations or sync services you use have their own privacy practices.</p>
 <h2>Store and support</h2>
-<p>If you get Twin Commander from the Mac App Store or Microsoft Store, that store processes the download and any purchases under its own privacy policy. Twin Commander checks your trial and purchase status with the store. Files, server details and SSH credentials are not part of that check. ChatbotsPlace does not receive your payment card details from Twin Commander.</p>
+<p>The Mac App Store, Microsoft Store or Google Play processes downloads and payments under its own privacy policy. Twin Commander checks your purchase status with the store. On Android, the app records the start and end of the trial on your device, verifies purchase receipts from Google Play and stores any proof of complimentary access locally. Files, server details and SSH credentials are not part of that check. ChatbotsPlace does not receive your payment card details from Twin Commander.</p>
 <p>The <a href="https://hao1300.github.io/twin-commander-support/">support website</a> is hosted on GitHub Pages. When you visit it, GitHub receives ordinary web requests and handles them under the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>. We use no analytics scripts or advertising on the support site.</p>
 <p>If you contact us, we receive your email address and the information you choose to send so that we can help. We retain support correspondence as needed to handle and follow up on your request and meet applicable legal obligations. Please remove credentials, private keys and confidential file contents from messages and screenshots. Contact <a href="mailto:support@chatbotsplace.com">support@chatbotsplace.com</a> with questions about your information or to request deletion of a support conversation.</p>
 </main>
